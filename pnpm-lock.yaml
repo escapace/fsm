@@ -190,8 +190,8 @@ importers:
         specifier: ^1.0.0
         version: 1.0.0(es-toolkit@1.53.2)
       '@escapace/typelevel':
-        specifier: ^2.0.5
-        version: 2.0.5
+        specifier: ^2.0.6
+        version: 2.0.6
       coastal:
         specifier: ^0.4.0
         version: 0.4.0
@@ -561,9 +561,8 @@ packages:
     peerDependencies:
       syncpack: ^15 || ^16
 
-  '@escapace/typelevel@2.0.5':
-    resolution: {integrity: sha512-laUxDzfGWezIhd+3b4vGev3InXapQ5ab4tgn2BSyouBPyfL7JaTnDaYJIq/8zz1KSg5gjakD+Gm6aNcpYe2N3Q==}
-    engines: {pnpm: '>=10.14.0'}
+  '@escapace/typelevel@2.0.6':
+    resolution: {integrity: sha512-J/Jbp67e6E02G8ZbLZzBH5NJ05QZ/sK17WM0VqjGBFX4XUs+nged8GISqYRuFwpsj31nZiccE5AGSpo39l7doQ==}
 
   '@eslint-community/eslint-utils@4.10.1':
     resolution: {integrity: sha512-cuadcxVFE8sDK6iWJbs8Sn0av2Nrh2QSGQhVlBW9AaAHqHwjWsZHT8LJ4hFGPh7ASBV2deFdM7H/DPjulmh8rg==}
@@ -3681,7 +3680,7 @@ snapshots:
     dependencies:
       syncpack: 15.3.4
 
-  '@escapace/typelevel@2.0.5': {}
+  '@escapace/typelevel@2.0.6': {}
 
   '@eslint-community/eslint-utils@4.10.1(eslint@10.15.0)':
     dependencies:
